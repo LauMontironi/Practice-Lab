@@ -1,0 +1,10 @@
+:host {
+    display: block;
+    width: 100%;
+}
+
+/* opcional: un poquito más de aire entre secciones si lo necesitas */
+.page-wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+}

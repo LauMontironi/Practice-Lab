@@ -1,0 +1,16 @@
+<section class="container py-4 page-wrap">
+    <header class="app-hero mb-4">
+        <h1 class="app-title">Genera tu evento</h1>
+    </header>
+
+    <div class="row g-4 align-items-start">
+        <div class="col-12 col-lg-5">
+            <app-event-create (eventCreated)="onEventCreated($event)"></app-event-create>
+        </div>
+
+        <div class="col-12 col-lg-7">
+            <app-event-list [events]="allEvents" (removeEvent)="onRemoveEvent($event)">
+            </app-event-list>
+        </div>
+    </div>
+</section>

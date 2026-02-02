@@ -1,0 +1,49 @@
+<div class="panel">
+    <header class="panel-head">
+        <h2 class="panel-title">
+            {{ mode() === 'child' ? 'Añade Niños' : 'Añade Familiar' }}
+        </h2>
+        <p class="panel-subtitle">Completa los datos del nuevo miembro.</p>
+    </header>
+
+    <div class="grid">
+        <div class="field">
+            <label class="label">Rol / Género</label>
+            <select class="input" [(ngModel)]="newChild.genero">
+                <option value="" disabled selected>Selecciona una opción</option>
+                @if (mode() === 'child') {
+                <option value="boy">Boy</option>
+                <option value="girl">Girl</option>
+                } @else {
+                <option value="mother">Mother</option>
+                <option value="father">Father</option>
+                <option value="grandma">Grandma</option>
+                <option value="grandpa">Grandpa</option>
+                <option value="aunt">Aunt</option>
+                <option value="uncle">Uncle</option>
+                }
+            </select>
+        </div>
+
+        <div class="field">
+            <label class="label">Nombre</label>
+            <input class="input" type="text" [(ngModel)]="newChild.name" placeholder="Nombre" />
+        </div>
+
+        <div class="field">
+            <label class="label">Birthdate 🎂</label>
+            <input class="input" type="date" [(ngModel)]="newChild.birthday" />
+        </div>
+
+        <div class="field field-full">
+            <label class="label">Notas</label>
+            <textarea class="textarea" rows="4" [(ngModel)]="newChild.notes"></textarea>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button class="btn-primary" type="button" (click)="handleClick()">
+            Crear Miembro
+        </button>
+    </div>
+</div>

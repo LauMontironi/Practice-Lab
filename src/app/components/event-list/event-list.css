@@ -1,0 +1,178 @@
+:host {
+    display: block;
+    width: 100%;
+}
+
+.panel {
+    background: rgba(255, 255, 255, .96);
+    border: 1px solid rgba(17, 24, 39, .10);
+    border-radius: 22px;
+    box-shadow: 0 18px 45px rgba(17, 24, 39, .10);
+    padding: 24px;
+}
+
+.panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.panel-title {
+    margin: 0 0 6px;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.panel-subtitle {
+    margin: 0;
+    color: rgba(31, 41, 55, .72);
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
+.badge {
+    flex: none;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-weight: 850;
+    font-size: 12.5px;
+    background: rgba(79, 70, 229, .10);
+    border: 1px solid rgba(79, 70, 229, .18);
+    color: rgba(79, 70, 229, 1);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.event-card {
+    border-radius: 20px;
+    border: 1px solid rgba(17, 24, 39, .10);
+    background: rgba(255, 255, 255, .92);
+    box-shadow: 0 12px 28px rgba(17, 24, 39, .08);
+    padding: 18px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(17, 24, 39, .12);
+}
+
+.top {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.pill {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    background: rgba(16, 185, 129, .10);
+    border: 1px solid rgba(16, 185, 129, .18);
+    color: rgba(16, 185, 129, 1);
+}
+
+.pill.muted {
+    background: rgba(31, 41, 55, .06);
+    border: 1px solid rgba(31, 41, 55, .10);
+    color: rgba(31, 41, 55, .75);
+}
+
+.title {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.meta {
+    margin: 0 0 12px;
+    color: rgba(31, 41, 55, .75);
+    font-size: 13.5px;
+}
+
+.details {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.details p {
+    margin: 0;
+    color: rgba(31, 41, 55, .82);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.k {
+    display: inline-block;
+    min-width: 62px;
+    font-weight: 900;
+    color: rgba(31, 41, 55, .72);
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.by {
+    color: rgba(31, 41, 55, .60);
+}
+
+.btn-mini {
+    border: 0;
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-weight: 850;
+    background: rgba(79, 70, 229, .10);
+    border: 1px solid rgba(79, 70, 229, .18);
+    color: rgba(79, 70, 229, 1);
+}
+
+.empty {
+    border-radius: 20px;
+    border: 1px dashed rgba(17, 24, 39, .18);
+    background: rgba(31, 41, 55, .03);
+    padding: 26px;
+    text-align: center;
+}
+
+.empty-emoji {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.empty-title {
+    font-weight: 900;
+    margin-bottom: 4px;
+}
+
+.empty-sub {
+    color: rgba(31, 41, 55, .70);
+    font-size: 14px;
+}
+
+/* Clase que se aplica solo a los pares */
+.event-card.is-purple {
+    background-color: #9589d3;
+    /* Un púrpura/lavanda muy clarito */
+    border-color: #ddd6fe;
+    /* Borde a juego sutil */
+}
+
+/* Opcional: si quieres que el efecto hover sea diferente en las púrpuras */
+.event-card.is-purple:hover {
+    background-color: #ede9fe;
+    border-color: #c4b5fd;
+}

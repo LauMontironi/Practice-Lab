@@ -1,0 +1,49 @@
+<div class="panel">
+    <header class="panel-head">
+        <h2 class="panel-title">Genera tu evento</h2>
+        <p class="panel-subtitle">Completa los datos y crea un nuevo evento familiar.</p>
+    </header>
+
+    <div class="grid">
+        <div class="field">
+            <label class="label">Título del evento</label>
+            <input class="input" type="text" [(ngModel)]="newEvent.title" placeholder="Ej: Pediatra / Fútbol / Cumpleaños" />
+            <small class="text-muted">Vista previa: {{ newEvent.title }}</small>
+        </div>
+
+        <div class="field">
+            <label class="label">Child ID</label>
+            <input class="input" type="number" placeholder="Ej: 1" />
+            <small class="hint">Luego lo conectas a un selector por hijo/a.</small>
+        </div>
+
+        <div class="field">
+            <label class="label">Inicio</label>
+            <input class="input" type="datetime-local" [(ngModel)]="newEvent.start_at" />
+            <small class="text-muted">Vista previa: {{ newEvent.start_at |date : "fullDate"}}</small>
+        </div>
+
+        <div class="field">
+            <label class="label">Fin</label>
+            <input class="input" type="datetime-local" [(ngModel)]="newEvent.end_at" />
+            <small class="text-muted">Vista previa: {{ newEvent.end_at |date : "fullDate" }}</small>
+        </div>
+
+        <div class="field">
+            <label class="label">Lugar</label>
+            <input class="input" type="text" placeholder="Ej: Clínica / Colegio / Parque" [(ngModel)]="newEvent.location"/>
+            <small class="text-muted">Vista previa: {{ newEvent.end_at }}</small>
+        </div>
+
+        <div class="field field-full">
+            <label class="label">Notas</label>
+            <textarea class="textarea" rows="4" placeholder="Detalles extra, recordatorios, etc." [(ngModel)]="newEvent.notes"></textarea>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button class="btn-primary" type="button" (click)="handleClick()">
+            Crear evento
+        </button>
+    </div>
+</div>

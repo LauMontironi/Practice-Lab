@@ -1,0 +1,93 @@
+.home-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.badge {
+    display: inline-block;
+    background: #e2e8f0;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: black;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+    margin: 0;
+}
+
+/* ESTA ES LA CLASE QUE LAS PONE A LOS LADOS */
+.nav-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas iguales */
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.nav-card {
+    text-decoration: none;
+    color: #000;
+    background: #fff;
+    border: 2px solid #000;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 6px 6px 0px #000;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.nav-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0px #4f46e5;
+}
+
+.nav-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.nav-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.nav-card p {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0 0 20px 0;
+}
+
+.go-arrow {
+    margin-top: auto;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4f46e5;
+}
+
+/* Si la pantalla es pequeña (móvil), se ponen una abajo de otra */
+@media (max-width: 768px) {
+    .nav-cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+}

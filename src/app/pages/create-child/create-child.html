@@ -1,0 +1,21 @@
+<header class="app-hero mb-4">
+    <h1 class="app-title">
+        @if (type === 'child') { Generar Perfil de Niño }
+        @else { Generar Miembro Familiar }
+    </h1>
+</header>
+
+<div class="row">
+    <div class="col-lg-5">
+        <app-family-member-create [mode]="type" (child_created)="onChildCreated($event)">
+        </app-family-member-create>
+    </div>
+
+    <div class="col-lg-7">
+        <h2 class="panel-title">
+            {{ type === 'child' ? 'Niños registrados' : 'Familiares registrados' }}
+        </h2>
+        <app-family-member-list [children]="allChildren" [mode]="type" (deleteRequested)="onDeleteChild($event)">
+        </app-family-member-list>
+    </div>
+</div>

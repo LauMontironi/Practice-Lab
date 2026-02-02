@@ -1,0 +1,44 @@
+<section class="panel">
+    <header class="panel-head">
+        <div class="head-left">
+            <h2 class="panel-title">Eventos creados</h2>
+            <p class="panel-subtitle">Aquí aparecen las cards a medida que creas eventos.</p>
+        </div>
+        <span class="badge">{{ events().length }} eventos</span>
+    </header>
+
+<div class="list">
+    @for (event of events(); track $index; let isEven = $even) {
+
+    <article class="event-card" [class.is-purple]="isEven">
+        <div class="top">
+            <span class="pill">📅 {{ event.start_at | date : "fullDate" }}</span>
+            <span class="pill muted">⏱ {{ event.end_at | date : "fullDate" }}</span>
+            <span class="pill">📅 {{ event.start_at | date : "shortTime" }}</span>
+            <span class="pill muted">⏱ {{ event.end_at | date : "shortTime" }}</span>
+        </div>
+
+        <h3 class="title">New Activity: {{ event.title }}</h3>
+        <p class="meta">Belongs to child: <strong>#{{ event.child_id }}</strong></p>
+
+        <div class="details">
+            <p><span class="k">Place:</span> {{ event.location }}</p>
+            <p><span class="k">Notes:</span> {{ event.notes }}</p>
+        </div>
+
+        <div class="footer">
+            <small class="by">Created by: {{ event.created_by }}</small>
+            <!-- <button (click)="add($index)" class="btn-mini" type="button">Eliminar Evento</button> -->
+            <button (click)="RemoveTask($index)" class="btn-mini" type="button">Eliminar Evento</button>
+        </div>
+    </article>
+
+    } @empty {
+    <div class="empty">
+        <div class="empty-emoji">🗓️</div>
+        <div class="empty-title">Aún no hay eventos</div>
+        <div class="empty-sub">Crea el primero usando el panel de la izquierda.</div>
+    </div>
+    }
+</div>
+

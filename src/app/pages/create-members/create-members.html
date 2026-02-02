@@ -1,0 +1,36 @@
+<div class="page-create">
+    <header class="header-simple">
+        <h1>Create New Members</h1>
+    </header>
+
+    <section class="selection-grid">
+        <article class="member-card">
+            <div class="card-media">
+                <img src="new-child.jpg" class="main-img" />
+                <div class="hover-layer">
+                    <button class="btn-action" [routerLink]="['/create-child', 'child']">Create Child</button>
+                </div>
+            </div>
+            <div class="card-info">
+                <h3>Create New Child</h3>
+            </div>
+        </article>
+
+        <article class="member-card">
+            <div class="card-media">
+                <img src="other-members.jpg" class="main-img" />
+                <div class="hover-layer">
+                    <button class="btn-action" [routerLink]="['/create-child', 'member']">Add Member</button>
+                </div>
+            </div>
+            <div class="card-info">
+                <h3>Other Members</h3>
+            </div>
+        </article>
+    </section>
+</div>
+
+    <footer class="practice-footer">
+        <p>Family Schedule - Trabajo hecho por <strong>Laura Montironi</strong></p>
+        <small>Práctica para proyecto personal: Angular Frontend + Python FastAPI Backend (En proceso)</small>
+    </footer>
