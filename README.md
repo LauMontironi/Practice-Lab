@@ -8,8 +8,9 @@ La idea surge de la necesidad de organizar el caos diario y la saturación de co
 
 ### 🌐 Links del Proyecto Integral
 
-- **Frontend Live (Netlify):** [family-scheduler-front.netlify.app](https://family-scheduler-front.netlify.app/)
+- **Frontend Live (Vercell):** [https://family-scheduler-project.vercel.app/] (https://family-scheduler-project.vercel.app/)
 - **Backend API (Render):** [family-scheduler-project-backend.onrender.com/docs](https://family-scheduler-project-backend.onrender.com/docs#/)
+- **Live Demo practice Lab (vercell) [https://practice-lab-vert.vercel.app/]
 
 ---
 
